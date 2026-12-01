@@ -1005,6 +1005,83 @@ Inspired by a bioluminescent shore at night, where every wave breaking on the sa
    </tr>
 </table>
 
+---
+
+<p align="center">
+   <a href="https://codigrate.com/theme?product=patagonia&platform=macos%20terminal">
+      <img src="nature/patagonia-theme/icon.png" alt="Patagonia" width="160">
+   </a>
+</p>
+
+<h1 align="center">
+   Patagonia
+   <br>
+   (Premium)
+</h1>
+
+[![Premium – get on codigrate.com](https://img.shields.io/badge/Premium-Get%20on%20codigrate.com-00B4FF?style=for-the-badge)](https://codigrate.com/theme?product=patagonia&platform=macos%20terminal)
+
+## Description
+
+Inspired by the Perito Moreno Glacier in Patagonia, this light theme frames glacier white in electric ice blue, then lifts it with the bright blue of the Patagonian sky, the red of the lenga forest in autumn and the turquoise of the glacial lakes. The cool, clear surface keeps long sessions easy on the eyes while the sky blue, red and turquoise accents mark what matters.
+
+## Screenshots
+
+<img src="nature/patagonia-theme/screenshot-1.png" alt="Patagonia screenshot">
+
+## Color Palette
+
+<table>
+   <tr>
+      <td><img src="https://codigrate.com/util/color/EFF8FE.png?width=30&height=30" alt="#EFF8FE"></td>
+      <td>
+         Glacier White
+      </td>
+      <td>
+         Background
+      </td>
+      <td>
+         <a href="https://codigrate.com/tools/color/EFF8FE">#EFF8FE</a>
+      </td>
+   </tr>
+   <tr>
+      <td><img src="https://codigrate.com/util/color/06243F.png?width=30&height=30" alt="#06243F"></td>
+      <td>
+         Fjord Ink
+      </td>
+      <td>
+         Foreground
+      </td>
+      <td>
+         <a href="https://codigrate.com/tools/color/06243F">#06243F</a>
+      </td>
+   </tr>
+   <tr>
+      <td><img src="https://codigrate.com/util/color/B5DDFB.png?width=30&height=30" alt="#B5DDFB"></td>
+      <td>
+         Serac Blue
+      </td>
+      <td>
+         Selection Background
+      </td>
+      <td>
+         <a href="https://codigrate.com/tools/color/B5DDFB">#B5DDFB</a>
+      </td>
+   </tr>
+   <tr>
+      <td><img src="https://codigrate.com/util/color/0C6FD8.png?width=30&height=30" alt="#0C6FD8"></td>
+      <td>
+         Electric Azure
+      </td>
+      <td>
+         Cursor
+      </td>
+      <td>
+         <a href="https://codigrate.com/tools/color/0C6FD8">#0C6FD8</a>
+      </td>
+   </tr>
+</table>
+
 ## Cities
 
 <p align="center">

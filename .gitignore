@@ -7,6 +7,7 @@ generate-from-jetbrains-themes.js
 /nature/etna-theme/*.terminal
 /nature/fuji-theme/*.terminal
 /nature/ocean-theme/*.terminal
+/nature/patagonia-theme/*.terminal
 /nature/reynisfjara-theme/*.terminal
 /nature/salda-theme/*.terminal
 /nature/spring-theme/*.terminal
